@@ -3,7 +3,7 @@
     * Classe d'accès aux données de type singleton
     * qui utilise les services de la classe PDO
     */
- 
+
    class Connexion{   	
 		//Attribut statique
         private static $connexion;
