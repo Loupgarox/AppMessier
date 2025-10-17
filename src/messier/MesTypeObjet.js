@@ -12,16 +12,3 @@ export class MesTypeObjet extends Modele
         this.libelle = libelle ;
     }
 }
-
-export class DbMesTypeObjet
-{
-    constructor()
-    {
-
-    }
-
-    static build( jsonData )
-    {
-        return new MesTypeObjet( jsonData["code"], jsonData["libelle"] ) ;
-    }
-}
